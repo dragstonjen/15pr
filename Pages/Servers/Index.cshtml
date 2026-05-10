@@ -1,0 +1,20 @@
+﻿@page
+@model WebApplication1.Pages.Servers.IndexModel
+<h2>Список серверів</h2>
+<a asp-page="Create">Додати новий</a>
+
+<table border="1">
+    <tr>
+        <th>Назва</th>
+        <th>IP</th>
+        <th>Дії</th>
+    </tr>
+    @foreach(var server in Model.Servers)
+    {
+        <tr>
+            <td>@server.Name</td>
+            <td>@server.IpAddress</td>
+            <td><a asp-page="Details" asp-route-id="@server.Id">Деталі</a></td>
+        </tr>
+    }
+</table>

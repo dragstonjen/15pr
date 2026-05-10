@@ -1,0 +1,17 @@
+﻿@page
+@model WebApplication1.Pages.Servers.CreateModel
+<h2>Створити сервер</h2>
+
+<form method="post">
+    <div>
+        <label>Назва:</label>
+        <input asp-for="Input.Name" />
+        <span asp-validation-for="Input.Name" style="color:red"></span>
+    </div>
+    <div>
+        <label>IP Адреса:</label>
+        <input asp-for="Input.IpAddress" />
+        <span asp-validation-for="Input.IpAddress" style="color:red"></span>
+    </div>
+    <button type="submit">Зберегти</button>
+</form>
